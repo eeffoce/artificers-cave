@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="640" viewBox="0 0 144 640" shape-rendering="crispEdges">
+  <rect width="144" height="640" fill="none"/>
+  <defs>
+    <g id="hex-idle">
+      <rect x="22" y="6" width="4" height="6" fill="#54e2ae"/><rect x="18" y="12" width="20" height="4" fill="#0b0c0b"/><rect x="22" y="8" width="12" height="8" fill="#111"/>
+      <rect x="24" y="18" width="10" height="10" fill="#151515"/><rect x="27" y="21" width="2" height="2" fill="#54e2ae"/><rect x="31" y="21" width="2" height="2" fill="#54e2ae"/>
+      <rect x="20" y="28" width="20" height="22" fill="#171717"/><rect x="18" y="36" width="24" height="10" fill="#242424"/><rect x="16" y="48" width="8" height="8" fill="#101010"/><rect x="34" y="48" width="8" height="8" fill="#101010"/>
+      <rect x="9" y="34" width="28" height="3" fill="#0b0b0b"/><rect x="36" y="25" width="3" height="26" fill="#d7a85a"/><rect x="36" y="22" width="4" height="4" fill="#54e2ae"/>
+    </g>
+    <g id="hex-walk">
+      <use href="#hex-idle"/><rect x="14" y="50" width="8" height="7" fill="#111"/><rect x="35" y="46" width="8" height="7" fill="#111"/>
+    </g>
+    <g id="hex-work">
+      <use href="#hex-idle"/><rect x="30" y="6" width="18" height="4" fill="#54e2ae"/><rect x="40" y="2" width="4" height="4" fill="#54e2ae"/><rect x="8" y="24" width="6" height="6" fill="#54e2ae"/>
+    </g>
+
+    <g id="turtle-idle">
+      <rect x="20" y="8" width="17" height="13" fill="#4fa36f"/><rect x="27" y="11" width="3" height="3" fill="#0d1914"/>
+      <rect x="14" y="22" width="26" height="24" fill="#7a5d3f"/><rect x="18" y="25" width="18" height="16" fill="#9b7a55"/><rect x="11" y="26" width="8" height="22" fill="#4fa36f"/>
+      <rect x="37" y="24" width="7" height="18" fill="#5d4b34"/><rect x="12" y="47" width="9" height="8" fill="#365d3e"/><rect x="30" y="47" width="9" height="8" fill="#365d3e"/><rect x="35" y="30" width="10" height="3" fill="#d2d0c5"/>
+    </g>
+    <g id="turtle-walk">
+      <use href="#turtle-idle"/><rect x="9" y="48" width="10" height="6" fill="#365d3e"/><rect x="31" y="45" width="10" height="6" fill="#365d3e"/>
+    </g>
+    <g id="turtle-work">
+      <use href="#turtle-idle"/><rect x="34" y="35" width="16" height="4" fill="#d2d0c5"/><rect x="44" y="32" width="6" height="8" fill="#9fb0b7"/>
+    </g>
+
+    <g id="plague-idle">
+      <rect x="20" y="8" width="18" height="14" fill="#323025"/><rect x="23" y="13" width="12" height="11" fill="#a6a477"/><rect x="27" y="16" width="2" height="2" fill="#111"/>
+      <rect x="17" y="25" width="24" height="20" fill="#53483d"/><rect x="18" y="25" width="8" height="7" fill="#898275"/><rect x="32" y="26" width="9" height="8" fill="#7b7466"/>
+      <rect x="14" y="45" width="9" height="10" fill="#252725"/><rect x="32" y="45" width="9" height="10" fill="#252725"/><rect x="35" y="32" width="3" height="24" fill="#75e35f"/>
+    </g>
+    <g id="plague-walk">
+      <use href="#plague-idle"/><rect x="10" y="47" width="10" height="7" fill="#252725"/><rect x="33" y="43" width="10" height="7" fill="#252725"/>
+    </g>
+    <g id="plague-work">
+      <use href="#plague-idle"/><rect x="35" y="25" width="4" height="28" fill="#75e35f"/><rect x="38" y="33" width="5" height="6" fill="#75e35f"/>
+    </g>
+
+    <g id="frog-idle">
+      <rect x="15" y="8" width="25" height="6" fill="#7b2c35"/><rect x="19" y="13" width="18" height="12" fill="#4f9a44"/><rect x="22" y="16" width="4" height="4" fill="#d97535"/><rect x="32" y="16" width="4" height="4" fill="#d97535"/>
+      <rect x="18" y="26" width="22" height="19" fill="#f0f0e6"/><rect x="37" y="24" width="11" height="18" fill="#b41f2d"/><rect x="16" y="45" width="8" height="10" fill="#20262c"/><rect x="32" y="45" width="8" height="10" fill="#20262c"/><rect x="34" y="19" width="18" height="2" fill="#d7d2b8"/>
+    </g>
+    <g id="frog-walk">
+      <use href="#frog-idle"/><rect x="10" y="48" width="12" height="5" fill="#4f9a44"/><rect x="34" y="44" width="11" height="5" fill="#4f9a44"/>
+    </g>
+    <g id="frog-work">
+      <use href="#frog-idle"/><rect x="28" y="8" width="26" height="2" fill="#d7d2b8"/><rect x="50" y="7" width="2" height="5" fill="#d7d2b8"/>
+    </g>
+
+    <g id="peacock-idle">
+      <rect x="21" y="4" width="14" height="20" fill="#036a91"/><rect x="23" y="17" width="12" height="8" fill="#ded3c3"/>
+      <rect x="17" y="26" width="23" height="21" fill="#0d7d91"/><rect x="13" y="27" width="7" height="20" fill="#b89c52"/><rect x="39" y="27" width="7" height="20" fill="#b89c52"/>
+      <rect x="12" y="47" width="10" height="7" fill="#1b987c"/><rect x="24" y="48" width="10" height="7" fill="#1b987c"/><rect x="36" y="47" width="10" height="7" fill="#1b987c"/>
+    </g>
+    <g id="peacock-walk">
+      <use href="#peacock-idle"/><rect x="11" y="48" width="12" height="6" fill="#d8c3a9"/><rect x="34" y="45" width="10" height="6" fill="#d8c3a9"/>
+    </g>
+    <g id="peacock-work">
+      <use href="#peacock-idle"/><rect x="31" y="23" width="6" height="6" fill="#6fb7e8"/><rect x="33" y="25" width="2" height="2" fill="#f5f5e8"/>
+    </g>
+
+    <g id="thorn-idle">
+      <rect x="16" y="8" width="24" height="13" fill="#193d24"/><rect x="22" y="13" width="12" height="11" fill="#dab0a1"/><rect x="17" y="25" width="24" height="23" fill="#346f35"/>
+      <rect x="13" y="27" width="7" height="9" fill="#bb55e8"/><rect x="38" y="27" width="7" height="9" fill="#bb55e8"/><rect x="14" y="48" width="9" height="8" fill="#324022"/><rect x="32" y="48" width="9" height="8" fill="#324022"/>
+    </g>
+    <g id="thorn-walk">
+      <use href="#thorn-idle"/><rect x="10" y="50" width="11" height="6" fill="#324022"/><rect x="34" y="45" width="10" height="6" fill="#324022"/>
+    </g>
+    <g id="thorn-work">
+      <use href="#thorn-idle"/><rect x="8" y="20" width="7" height="12" fill="#bb55e8"/><rect x="40" y="18" width="7" height="12" fill="#bb55e8"/><rect x="10" y="53" width="34" height="3" fill="#39b36f"/>
+    </g>
+
+    <g id="raven-idle">
+      <rect x="20" y="8" width="20" height="15" fill="#1e1f22"/><rect x="34" y="13" width="8" height="4" fill="#151618"/><rect x="25" y="14" width="3" height="3" fill="#d0c97d"/>
+      <rect x="17" y="24" width="24" height="19" fill="#7c723f"/><rect x="16" y="24" width="22" height="8" fill="#c7c9c2"/><rect x="13" y="43" width="11" height="11" fill="#5c3a80"/><rect x="31" y="43" width="11" height="11" fill="#5c3a80"/><rect x="9" y="25" width="3" height="28" fill="#d4d6d8"/>
+    </g>
+    <g id="raven-walk">
+      <use href="#raven-idle"/><rect x="9" y="47" width="12" height="6" fill="#5c3a80"/><rect x="33" y="44" width="10" height="6" fill="#5c3a80"/>
+    </g>
+    <g id="raven-work">
+      <use href="#raven-idle"/><rect x="7" y="19" width="3" height="34" fill="#d4d6d8"/><rect x="5" y="18" width="7" height="2" fill="#d4d6d8"/>
+    </g>
+
+    <g id="seed-idle">
+      <rect x="18" y="9" width="20" height="12" fill="#2d1630"/><rect x="22" y="14" width="13" height="11" fill="#8f5b43"/><rect x="18" y="26" width="24" height="22" fill="#c83f53"/>
+      <rect x="14" y="29" width="8" height="10" fill="#6dd15f"/><rect x="34" y="29" width="8" height="10" fill="#6dd15f"/><rect x="13" y="48" width="9" height="8" fill="#836244"/><rect x="32" y="48" width="9" height="8" fill="#836244"/><rect x="37" y="42" width="12" height="5" fill="#58a45f"/>
+    </g>
+    <g id="seed-walk">
+      <use href="#seed-idle"/><rect x="9" y="50" width="11" height="6" fill="#836244"/><rect x="34" y="45" width="10" height="6" fill="#836244"/>
+    </g>
+    <g id="seed-work">
+      <use href="#seed-idle"/><rect x="26" y="23" width="10" height="8" fill="#6dd15f"/><rect x="28" y="19" width="2" height="5" fill="#6dd15f"/><rect x="33" y="19" width="2" height="5" fill="#6dd15f"/>
+    </g>
+
+    <g id="hood-idle">
+      <rect x="15" y="6" width="28" height="18" fill="#1c3a32"/><rect x="23" y="14" width="13" height="10" fill="#e4c8aa"/><rect x="18" y="25" width="24" height="23" fill="#24463e"/>
+      <rect x="14" y="34" width="8" height="10" fill="#1c3a32"/><rect x="13" y="48" width="9" height="8" fill="#211915"/><rect x="32" y="48" width="9" height="8" fill="#211915"/><rect x="35" y="16" width="4" height="34" fill="#5a3827"/><rect x="37" y="11" width="7" height="7" fill="#d66a29"/>
+    </g>
+    <g id="hood-walk">
+      <use href="#hood-idle"/><rect x="10" y="50" width="11" height="6" fill="#211915"/><rect x="34" y="45" width="10" height="6" fill="#211915"/>
+    </g>
+    <g id="hood-work">
+      <use href="#hood-idle"/><rect x="38" y="9" width="8" height="8" fill="#d66a29"/><rect x="40" y="11" width="4" height="4" fill="#f8c35a"/>
+    </g>
+
+    <g id="runner-idle">
+      <rect x="21" y="7" width="16" height="14" fill="#c8b17d"/><rect x="22" y="15" width="12" height="10" fill="#87634d"/><rect x="17" y="25" width="24" height="21" fill="#d6c49a"/>
+      <rect x="13" y="27" width="8" height="16" fill="#a29056"/><rect x="39" y="27" width="8" height="16" fill="#a29056"/><rect x="14" y="46" width="9" height="10" fill="#73362f"/><rect x="33" y="46" width="9" height="10" fill="#73362f"/><rect x="37" y="22" width="12" height="8" fill="#b05a3d"/>
+    </g>
+    <g id="runner-walk">
+      <use href="#runner-idle"/><rect x="10" y="48" width="12" height="6" fill="#73362f"/><rect x="36" y="43" width="10" height="6" fill="#73362f"/>
+    </g>
+    <g id="runner-work">
+      <use href="#runner-idle"/><rect x="36" y="18" width="15" height="10" fill="#b05a3d"/><rect x="43" y="16" width="7" height="4" fill="#d6c49a"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 0)"><use href="#hex-idle"/></g><g transform="translate(48 0)"><use href="#hex-walk"/></g><g transform="translate(96 0)"><use href="#hex-work"/></g>
+  <g transform="translate(0 64)"><use href="#turtle-idle"/></g><g transform="translate(48 64)"><use href="#turtle-walk"/></g><g transform="translate(96 64)"><use href="#turtle-work"/></g>
+  <g transform="translate(0 128)"><use href="#plague-idle"/></g><g transform="translate(48 128)"><use href="#plague-walk"/></g><g transform="translate(96 128)"><use href="#plague-work"/></g>
+  <g transform="translate(0 192)"><use href="#frog-idle"/></g><g transform="translate(48 192)"><use href="#frog-walk"/></g><g transform="translate(96 192)"><use href="#frog-work"/></g>
+  <g transform="translate(0 256)"><use href="#peacock-idle"/></g><g transform="translate(48 256)"><use href="#peacock-walk"/></g><g transform="translate(96 256)"><use href="#peacock-work"/></g>
+  <g transform="translate(0 320)"><use href="#thorn-idle"/></g><g transform="translate(48 320)"><use href="#thorn-walk"/></g><g transform="translate(96 320)"><use href="#thorn-work"/></g>
+  <g transform="translate(0 384)"><use href="#raven-idle"/></g><g transform="translate(48 384)"><use href="#raven-walk"/></g><g transform="translate(96 384)"><use href="#raven-work"/></g>
+  <g transform="translate(0 448)"><use href="#seed-idle"/></g><g transform="translate(48 448)"><use href="#seed-walk"/></g><g transform="translate(96 448)"><use href="#seed-work"/></g>
+  <g transform="translate(0 512)"><use href="#hood-idle"/></g><g transform="translate(48 512)"><use href="#hood-walk"/></g><g transform="translate(96 512)"><use href="#hood-work"/></g>
+  <g transform="translate(0 576)"><use href="#runner-idle"/></g><g transform="translate(48 576)"><use href="#runner-walk"/></g><g transform="translate(96 576)"><use href="#runner-work"/></g>
+</svg>

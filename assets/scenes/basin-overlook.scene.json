@@ -1,0 +1,49 @@
+{
+  "id": "cave-basin-overlook",
+  "title": "Basin Overlook",
+  "region": "cave",
+  "role": "overlook",
+  "baseImage": "assets/scenes/basin-overlook.png",
+  "status": "style-anchor",
+  "exits": [
+    {
+      "to": "mountain-stone-path",
+      "label": "Valley path",
+      "area": "center-lower-trail"
+    },
+    {
+      "to": "cave-moss-tunnel",
+      "label": "Cave tunnel",
+      "area": "left-foreground-shadow"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "stone-marker",
+      "label": "Weathered marker",
+      "area": "lower-left-stone",
+      "type": "inspect"
+    }
+  ],
+  "overlayPool": [
+    "low-valley-mist",
+    "dust-motes",
+    "hanging-vine-shadow"
+  ],
+  "eventPool": [
+    {
+      "id": "brief-distant-glimmer",
+      "chance": 0.08
+    },
+    {
+      "id": "falling-pebble-shadow",
+      "chance": 0.12
+    }
+  ],
+  "continuity": {
+    "time": "late afternoon",
+    "weather": "clear sky with valley mist",
+    "light": "warm exterior light, cool cave shadow",
+    "notes": "Strong composition reference. Future matching scenes should be more painted and stylized."
+  }
+}

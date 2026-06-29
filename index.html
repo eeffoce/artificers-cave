@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artificer's Cave</title>
+    <link rel="preload" href="assets/scenes/basin-overlook.png" as="image" />
+    <link rel="preload" href="assets/scenes/mountain-foot-peddler.png" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="cave" aria-live="polite">
+      <section class="scene" id="scene" data-scene="entrance">
+        <div class="scene__painting" id="painting"></div>
+        <div class="scene__weather" id="weather"></div>
+        <div class="scene__event" id="eventLayer"></div>
+        <div class="scene__cave-frame" id="caveFrame"></div>
+        <div class="scene__wash"></div>
+
+        <button class="hotspot hotspot--runes" data-secret="runes" aria-label="Inspect faint runes"></button>
+        <button class="hotspot hotspot--satchel" data-secret="satchel" aria-label="Inspect abandoned satchel"></button>
+        <button class="choice choice--shop" data-choice="shop" aria-label="Enter the peddler's shop"></button>
+        <button class="choice choice--cave" data-choice="cave" aria-label="Enter the cave"></button>
+
+        <button class="nav nav--left" data-dir="left" aria-label="Look left"><span></span></button>
+        <button class="nav nav--right" data-dir="right" aria-label="Look right"><span></span></button>
+        <button class="nav nav--forward" data-dir="forward" aria-label="Move forward"><span></span></button>
+        <button class="nav nav--back" data-dir="back" aria-label="Step back"><span></span></button>
+
+        <aside class="whisper" id="whisper" aria-hidden="true"></aside>
+      </section>
+
+      <button class="sigil" id="sigil" aria-label="Open field notes"><span></span></button>
+      <aside class="notes" id="notes" aria-hidden="true">
+        <p class="notes__kicker">Field Notes</p>
+        <h1>Artificer's Cave</h1>
+        <p id="sceneText"></p>
+        <p class="notes__hint">The Basin was found, not made. The Artificer only listened long enough to remain.</p>
+      </aside>
+    </main>
+
+    <script src="scenes.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
