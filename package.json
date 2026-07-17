@@ -1,0 +1,28 @@
+{
+  "name": "artificers-cave-website",
+  "version": "1.0.0",
+  "description": "A lightweight atmospheric exploration site inspired by old internet mystery pages, Myst-like scene movement, and environmental storytelling.",
+  "main": "scenes.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eeffoce/artificers-cave.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eeffoce/artificers-cave/issues"
+  },
+  "homepage": "https://github.com/eeffoce/artificers-cave#readme",
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "interactjs": "^1.10.27"
+  }
+}

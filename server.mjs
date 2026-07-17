@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const root = __dirname;
-const port = Number(process.env.PORT || 4173);
+const port = Number(process.env.PORT || 4174);
 const latestPath = path.join(root, "agent-events.json");
 
 const types = {
@@ -82,5 +82,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(port, "127.0.0.1", () => {
-  console.log(`Agent realm server running at http://127.0.0.1:${port}`);
+  console.log(`Artificer's Cave server running at http://127.0.0.1:${port}`);
 });

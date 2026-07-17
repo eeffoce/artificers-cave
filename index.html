@@ -14,31 +14,122 @@
         <div class="scene__painting" id="painting"></div>
         <div class="scene__weather" id="weather"></div>
         <div class="scene__event" id="eventLayer"></div>
+        <div class="scene__effects" id="effectsLayer" aria-hidden="true"></div>
         <div class="scene__cave-frame" id="caveFrame"></div>
         <div class="scene__wash"></div>
-
-        <button class="hotspot hotspot--runes" data-secret="runes" aria-label="Inspect faint runes"></button>
-        <button class="hotspot hotspot--satchel" data-secret="satchel" aria-label="Inspect abandoned satchel"></button>
-        <button class="choice choice--shop" data-choice="shop" aria-label="Enter the peddler's shop"></button>
-        <button class="choice choice--cave" data-choice="cave" aria-label="Enter the cave"></button>
+        <div class="scene__choices" id="choiceLayer" aria-hidden="true"></div>
+        <div class="scene__items" id="sceneItems" aria-hidden="true"></div>
+        <div class="corner-editor" id="cornerEditor" hidden aria-hidden="true">
+          <button class="corner-editor__handle" data-corner="0" type="button" aria-label="Top left corner"></button>
+          <button class="corner-editor__handle" data-corner="1" type="button" aria-label="Top right corner"></button>
+          <button class="corner-editor__handle" data-corner="2" type="button" aria-label="Bottom right corner"></button>
+          <button class="corner-editor__handle" data-corner="3" type="button" aria-label="Bottom left corner"></button>
+          <button class="corner-editor__handle corner-editor__handle--center" data-corner-center="move" type="button" aria-label="Move selected area"></button>
+        </div>
+        <div class="scene__label" id="sceneLabel"></div>
 
         <button class="nav nav--left" data-dir="left" aria-label="Look left"><span></span></button>
         <button class="nav nav--right" data-dir="right" aria-label="Look right"><span></span></button>
         <button class="nav nav--forward" data-dir="forward" aria-label="Move forward"><span></span></button>
         <button class="nav nav--back" data-dir="back" aria-label="Step back"><span></span></button>
-
-        <aside class="whisper" id="whisper" aria-hidden="true"></aside>
       </section>
 
-      <button class="sigil" id="sigil" aria-label="Open field notes"><span></span></button>
-      <aside class="notes" id="notes" aria-hidden="true">
-        <p class="notes__kicker">Field Notes</p>
-        <h1>Artificer's Cave</h1>
-        <p id="sceneText"></p>
-        <p class="notes__hint">The Basin was found, not made. The Artificer only listened long enough to remain.</p>
-      </aside>
+      <div class="edit-panel" id="editPanel" hidden>
+        <div class="edit-panel__topbar" id="editPanelHandle">
+          <p class="edit-panel__title">Touch Area Editor</p>
+          <button class="edit-panel__collapse" id="editPanelCollapse" type="button" aria-label="Collapse touch area editor">Hide</button>
+        </div>
+        <div class="edit-panel__body" id="editPanelBody">
+        <p class="edit-panel__status" id="editStatus">Select an area, then drag it or pull any edge or corner to resize it.</p>
+        <div class="edit-panel__actions">
+          <button class="edit-panel__button" id="saveLayoutButton" type="button">Save Layout</button>
+          <button class="edit-panel__button" id="addAreaButton" type="button">Add Invisible Button</button>
+          <button class="edit-panel__button" id="addVisibleAreaButton" type="button">Add Visible Button</button>
+          <button class="edit-panel__button" id="removeAreaButton" type="button">Remove Selected</button>
+          <button class="edit-panel__button" id="resetSceneButton" type="button">Reset Scene</button>
+        </div>
+        <div class="edit-panel__inspector" id="editInspector" hidden>
+          <p class="edit-panel__subtitle" id="editInspectorTitle">Selected Touch Area</p>
+          <label class="edit-panel__field">
+            <span>Light Effect</span>
+            <select class="edit-panel__select" id="effectTypeInput">
+              <option value="none">None</option>
+              <option value="bloom">Bloom</option>
+              <option value="crystal">Crystal</option>
+              <option value="shelf">Shelf Warmth</option>
+              <option value="reveal">Reveal</option>
+              <option value="deep">Deep Tunnel</option>
+              <option value="twinkle">Twinkle</option>
+            </select>
+          </label>
+          <label class="edit-panel__field">
+            <span>Light Strength</span>
+            <div class="edit-panel__inline">
+              <input class="edit-panel__range" id="effectStrengthInput" type="range" min="40" max="140" step="1" />
+              <output class="edit-panel__value" id="effectStrengthValue">100%</output>
+            </div>
+          </label>
+          <label class="edit-panel__field">
+            <span>Glow Color</span>
+            <input class="edit-panel__color" id="glowColorInput" type="color" value="#ffd35a" />
+          </label>
+          <label class="edit-panel__field">
+            <span>Light Trigger</span>
+            <select class="edit-panel__select" id="effectTriggerInput">
+              <option value="hover">Hover</option>
+              <option value="click">Click</option>
+              <option value="both">Hover + Click</option>
+            </select>
+          </label>
+          <label class="edit-panel__field">
+            <span>Hover Delay</span>
+            <select class="edit-panel__select" id="effectDelayInput">
+              <option value="0">Instant</option>
+              <option value="5">5 seconds</option>
+              <option value="15">15 seconds</option>
+              <option value="30">30 seconds</option>
+            </select>
+          </label>
+          <label class="edit-panel__field">
+            <span>Effect Timeout</span>
+            <div class="edit-panel__inline">
+              <input class="edit-panel__range" id="effectHoldInput" type="range" min="0" max="10" step="0.1" />
+              <output class="edit-panel__value" id="effectHoldValue">0.0s</output>
+            </div>
+          </label>
+          <label class="edit-panel__field">
+            <span>Glow Spread</span>
+            <div class="edit-panel__inline">
+              <input class="edit-panel__range" id="glowSizeInput" type="range" min="0" max="100" step="1" />
+              <output class="edit-panel__value" id="glowSizeValue">50%</output>
+            </div>
+          </label>
+          <label class="edit-panel__field" id="twinkleLengthField" hidden>
+            <span>Twinkle Length</span>
+            <div class="edit-panel__inline">
+              <input class="edit-panel__range" id="twinkleLengthInput" type="range" min="0" max="100" step="1" />
+              <output class="edit-panel__value" id="twinkleLengthValue">100%</output>
+            </div>
+          </label>
+          <label class="edit-panel__field">
+            <span>Glow Softness</span>
+            <div class="edit-panel__inline">
+              <input class="edit-panel__range" id="glowBlurInput" type="range" min="0" max="36" step="1" />
+              <output class="edit-panel__value" id="glowBlurValue">14px</output>
+            </div>
+          </label>
+          <label class="edit-panel__field">
+            <span>Note For This Bubble</span>
+            <textarea class="edit-panel__textarea" id="areaNoteInput" rows="4" placeholder="What should this bubble do later?"></textarea>
+          </label>
+        </div>
+        </div>
+      </div>
+      <button class="edit-toggle" id="editToggle" aria-label="Toggle edit mode">Edit</button>
     </main>
 
+    <script src="node_modules/gsap/dist/gsap.min.js"></script>
+    <script src="node_modules/interactjs/dist/interact.min.js"></script>
     <script src="scenes.js"></script>
     <script src="script.js"></script>
   </body>

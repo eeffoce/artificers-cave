@@ -8,6 +8,12 @@ Open the local preview at:
 http://127.0.0.1:4174/
 ```
 
+Run the local server with:
+
+```text
+node server.mjs
+```
+
 ## Editing Scenes
 
 Most content lives in `scenes.js`.
